@@ -10,7 +10,7 @@
     "ai-safety.jpg": "52e5075718eb7b91e46c201718e1f813288aead31d44f86f38b0fafa06ec582e",
     "ai-safety.pdf": "083292a7792e94e6b76c288e6bc1e90b91303ff78ad2b27009f6d44c2559d66d",
     "bits.css": "03721a9a0ec7dad0bc4e6a6fec98dc5171a635f96da320510b80321906617159",
-    "bits.js": "2ab8501adc740d9261fb7d1d24258892684462dd96dfe922ea1e7309164a1dcd",
+    "bits.js": "e676e9a94250bbce21a8810bff12814de939c0c63851039801a50e69b07558f1",
     "cloud-rakyat.jpg": "3d3d8acc4df138e659ed4a40f851ac76cf3342df8e2e574853a9ccea82e01788",
     "cloud-rakyat.pdf": "84bf1b070bbdbf7c02c2b3c3c3d950e3fae27f2dd6f584d86432344b4c7a1ac3",
     "cybersafe-rakyat.jpg": "d9559b24aa3012d4c983f01630748b4e58e1de511238dbc17e662a121c9462f3",
@@ -32,7 +32,7 @@
     "explore.js": "60fe1ebd53c580854ca6d73e23c9dd2104a8a4bb31442266d35ed75ee37c54b7",
     "facilities.jpg": "ac6f67dfb9c2d4249d9b6ce371b8849151ea950ba414014b8933c6cf209ca696",
     "folio.css": "2339b758c28e0cc183c961abc1c7a5e5845f99c29790e058e5437751e5929fb7",
-    "folio.js": "5b6555ea657effe9f07d029b612972a83ed419e033738b14a96cc0e39da3fbdb",
+    "folio.js": "bdfafcaf65ef4e2c21e2c808f7ad16871c012bc339f8aba2e5d26edcccaced94",
     "fortinet-cybersecurity-and-cloud-fundamentals-1.0.jpg": "771eda87a364723b571a6fdf03d3117d8808ab5a7f734523c864182f3feea48f",
     "fortinet-cybersecurity-and-cloud-fundamentals-1.0.pdf": "9cc4a4c98708780ad44c9a7fc6cf7ffa9f57cb192fc6ae357e34bbf99bdc032d",
     "fortinet-fortigate-7.6-operator-self-paced.jpg": "7f13ec4797ef9221ae15273b7d241876e79af761537f9b38a6305e3791397298",
@@ -58,7 +58,7 @@
     "gymlogin.jpg": "0b963d843fc21688a2f2a66fd1dbf917ff782506bb939a46e23133ce92997ad7",
     "gymweek.jpg": "0b21768c6e5b7cb702a25a16a18ecb2a54c4863f010024f04c79bce3cf6c69e6",
     "home.jpg": "9eaf04770a2ed9b61c652a8c4a8ba1e56ca4b49e1bb7ab7a06355cbd77c0580d",
-    "index.html": "c72fe14a395aa4ffe13a267de72e7d246041326ab381516f00d926c520836a3e",
+    "index.html": "3dd67cecd86546cd9960a629d555d58789a4ce60ef40b9d57151d133414434bc",
     "info-001.jpg": "d7bf8a2f84274157a475324ede68ed850382e75a31117a97129283feb11f9881",
     "info-002.jpg": "e151488359a3b1ded613c56aadd6c8dbe013800252282f310e618f87ff4356b2",
     "info-004.jpg": "b1a9f86aa7bbf6a8cd5f06716afe49f8c753ee5be948e7b60e978349d55ae866",
@@ -85,6 +85,9 @@
     "neuro-007.jpg": "e203deb67d674919109ef59714ff4fb5dbb7c6b181cccdabc86b0b662b64b389",
     "neuro-008.jpg": "185e049845ef8036fb1908c7b0baa6b61e0871ff8a58012ba660224521c1a838",
     "night.css": "cc6b85a95ff58fccb4af1a0024232843fe0d92523ef676052cc718b6f5ace1da",
+    "nutri1.jpg": "49f009d2a423e99b46195b63b7eae6fa9f85196e46b10c007e41e1f11e1dd032",
+    "nutri2.jpg": "77808507fd0740f5c632666bcab8de963cbdaa824b4ab220bcc6fbbc70e41ee3",
+    "nutri3.jpg": "0cf3aa53baa8daad834b08c4d1b794012c889af41769392383375fbd0e2fc43a",
     "powerbi-1.png": "418233a4cbb928f1732fc41abf69ebb4eee50c7cdad1090c81162cf6fadb1424",
     "powerbi-2.png": "3cacf8cdf18fbefb7f7bb84df56075f41a819e3787314d36814f272db24102d3",
     "ptar-literature.jpg": "f18133190d00c60602a5a89813323ce0bde51a3a33dab16972fb854482ea9788",
@@ -109,5 +112,5 @@
     "understanding-digital-transformation.pdf": "9f1a03e8d934a9fe146985ba6c1af9ed2103498f8a6c954847604f0b3896272a",
     "wlighting.jpg": "c1097c99f9532be4f9e9cbeb0ad43b3c91954be1482f1384a2a6c6c71ca33b51"
   },
-  "source": "569304dca42fc5d43aeecfefb9da364bd66d3b38"
+  "source": "f23c71e1b01274d2e320aab72624de652515f0c0"
 }
