@@ -12,7 +12,7 @@ ribbon.className='ribbon'
 works[0].before(ribbon)
 works.forEach((work,i)=>{
  const button=document.createElement('button')
- button.innerHTML='<img loading="lazy" alt="" src="'+['powerbi-1.png','home.jpg','terminal1.jpg','stay1.jpg','nutri1.jpg','gymlogin.jpg','mehome.jpg'][i]+'">0'+(i+1)+'　'+['Power BI','UniReserve','Parking','Sunshine Inn','NutriMatch','Paradis Island Gym','All About Me'][i]+' ↘'
+ button.innerHTML='<img loading="lazy" alt="" src="'+['powerbi-1.png','home.jpg','terminal1.jpg','stay1.jpg','nutri1.jpg','gymlogin.jpg','mehome.jpg','pitch.jpg'][i]+'">0'+(i+1)+'　'+['Power BI','UniReserve','Parking','Sunshine Inn','NutriMatch','Paradis Island Gym','All About Me','Beyond the Pitch'][i]+' ↘'
  button.onclick=()=>{works.forEach(w=>w.open=w===work);work.querySelector('summary').focus({preventScroll:true});work.scrollIntoView()}
  ribbon.append(button)
 })

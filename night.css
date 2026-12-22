@@ -408,3 +408,12 @@ main figure canvas{position:absolute;inset:-14%;width:128%;height:128%;filter:dr
 #journey li{scroll-margin-top:clamp(105px,21vh,210px)}
 @media(max-width:760px){.journeyChart{margin:20px auto 0}.ridge{max-height:155px}.ridgeInfo{min-height:80px}}
 @media(prefers-reduced-motion:reduce){.ridge button:before{transition:none}}
+
+@media(min-width:1000px){#projects .ribbon{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.bookPanel{display:grid;grid-template-columns:22% 1fr auto;align-items:center;gap:5%;background:radial-gradient(circle at 12% 45%,#544d2855,transparent 36%),#121d31;border:1px solid #ffffff20;border-radius:22px;padding:4%}
+.bookPanel .bookCover{display:block;width:100%;max-width:230px;margin:auto;transform:rotate(-4deg);box-shadow:4px 2px #ccc,8px 16px 30px #0007}
+#projects .bookPanel p{margin:0 0 20px;color:#ced8ed;line-height:1.6}
+.bookPanel .bookQR{margin:0;text-align:center;font-size:14px}
+.bookPanel .bookQR img{display:block;width:148px;border-radius:10px;margin:0 auto 10px}
+@media(max-width:760px){.bookPanel{grid-template-columns:1fr 1fr;gap:24px 12px;padding:24px 16px}.bookPanel div{grid-column:1/-1;grid-row:2}.bookPanel .bookQR img{width:min(32vw,148px)}}
+#projects .bookPanel .bookQR{color:#77f6db}
