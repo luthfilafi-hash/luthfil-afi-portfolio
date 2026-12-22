@@ -451,3 +451,58 @@ dialog button:active{transform:scale(.95)}
  #about .bioImage{max-width:400px}
  #about .bioCopy a{font-size:clamp(13px,4vw,16px)}
 }
+
+/* Contact */
+.logo img,.endLinks img{vertical-align:middle}
+.endLinks img{margin-right:7px}
+#connect,#contact:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,52px);padding:clamp(28px,4vw,68px) 0;background:none;align-items:stretch}
+#connect{display:block}
+.hello{position:relative;isolation:isolate;overflow:hidden;grid-column:1/-1;border-radius:30px;border:1px solid #344365;background:radial-gradient(ellipse at 80% 60%,#292957,transparent 56%),linear-gradient(120deg,#121e37,#0b1227);padding:clamp(32px,4.4vw,76px)}
+.thread{position:absolute;inset:-9% -4% -9% 49%;z-index:-1;transition:transform .8s ease-out;pointer-events:none}
+.thread svg{width:100%;height:100%;fill:none;stroke-width:.92;stroke-opacity:.52;filter:drop-shadow(0 0 8px #70ffed2b)}
+@media(prefers-reduced-motion:no-preference){
+ .thread svg{animation:weave 32s ease-in-out infinite alternate}
+ @keyframes weave{from{transform:rotate(-12deg)}to{transform:rotate(28deg) scale(1.07)}}
+ .hello .note{animation:bioLift .65s ease-out}
+}
+.note small{display:flex;align-items:center;gap:12px}
+.note small i{width:8px;height:8px;border-radius:100%;background:#7af8ca;box-shadow:0 0 0 6px #74f0cc18,0 0 16px #74f0cc88}
+:is(#contact,#connect) .note h2{font:500 clamp(55px,8vw,132px)/1 DM;letter-spacing:-.075em;margin:22px 0}
+:is(#contact,#connect) .note em{font:italic .99em Georgia;color:#b7afff}
+:is(#contact,#connect) .note p{font-size:clamp(16px,1.35vw,21px);max-width:min(45ch,54%);color:#c6d1e7;line-height:1.52;margin:0}
+.direct,.mailPair,.direct a,.direct button{display:flex;align-items:center}
+.direct{gap:12px;flex-wrap:wrap;margin-top:30px;font:650 16px DM}
+.mailPair,.chatLink{border-radius:40px;transition:transform .25s,box-shadow .25s}
+.mailPair{background:#79f9db;color:#071728;position:relative}
+.mailPair a{color:inherit;padding:0 18px 0 24px;height:58px}
+.mailPair button{height:44px;width:50px;justify-content:center;border:0;background:none;color:inherit;border-left:1px solid #14263440;cursor:pointer}
+.mailPair button:hover{opacity:.6}
+.mailPair output{position:absolute;left:20px;top:105%;color:#85ffdf;font-size:14px;user-select:all}
+.chatLink{height:58px;padding:0 24px;border:1px solid #7f91b7;background:#111c36}
+.mailPair:hover,.chatLink:hover{transform:translateY(-3px);box-shadow:0 9px 34px #71ecd322}
+.channels{display:grid}
+.channels a{display:flex;align-items:center;gap:6%;border-bottom:1px solid #344365;min-height:72px;font:500 clamp(21px,2vw,32px) DM;letter-spacing:-.04em;transition:padding .3s,color .3s}
+.channels a:hover{padding-left:12px}
+.channels span{margin-left:auto;color:#79f9db}
+#contact .local{display:flex;flex-direction:column;justify-content:space-between}
+#contact .town{margin:22px 0 10px}
+#contact .local a{margin-top:20px}
+@media(max-width:850px){
+ #contact:not([hidden]){grid-template-columns:100%}
+ .thread{inset:0 -14% 0 51%;opacity:.65}
+ :is(#contact,#connect) .note p{max-width:60%}
+}
+@media(max-width:620px){
+ .logo img{width:28px;height:28px}
+ .hello{padding:28px 20px 38px;border-radius:22px}
+ .thread{inset:auto -15% -4% 36%;height:57%;opacity:.48;mask-image:linear-gradient(transparent,black 55%)}
+ :is(#contact,#connect) .note h2{font-size:12vw;margin:18px 0}
+ :is(#contact,#connect) .note p{max-width:none;font-size:15px}
+ .direct{flex-direction:column;align-items:start;gap:30px;margin-top:20px;font-size:14px}
+ .mailPair a{height:50px;padding:0 12px 0 16px}
+ .chatLink{height:46px;padding:0 18px}
+ .channels a{font-size:20px}
+ .endLinks a:first-child{width:100%}
+ .endLinks a:nth-child(2){order:0;width:auto}
+}
+@media(max-width:355px){.mailPair a{font-size:13px;padding-inline:10px}.mailPair button{width:44px}}
