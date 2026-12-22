@@ -9,8 +9,8 @@
     "ai-nation.pdf": "4d67cada863ddc0efc03b080c7bab09b8d1c4dc5b3ae93d46ed31a0a421289b7",
     "ai-safety.jpg": "52e5075718eb7b91e46c201718e1f813288aead31d44f86f38b0fafa06ec582e",
     "ai-safety.pdf": "083292a7792e94e6b76c288e6bc1e90b91303ff78ad2b27009f6d44c2559d66d",
-    "bits.css": "03721a9a0ec7dad0bc4e6a6fec98dc5171a635f96da320510b80321906617159",
-    "bits.js": "93c3251aefdc878601482e6f1e84ff611cf8fcee538911c7156ea72fb38d120c",
+    "bits.css": "2d7ac42e519a80bce6d81fe7758b1f0d4fd2fdb611552dadfea92d4added8889",
+    "bits.js": "7df71713d6a4dd30a5a8bfb4eb2cdb812552cd987d8e73a2df43071d22077137",
     "cloud-rakyat.jpg": "3d3d8acc4df138e659ed4a40f851ac76cf3342df8e2e574853a9ccea82e01788",
     "cloud-rakyat.pdf": "84bf1b070bbdbf7c02c2b3c3c3d950e3fae27f2dd6f584d86432344b4c7a1ac3",
     "cybersafe-rakyat.jpg": "d9559b24aa3012d4c983f01630748b4e58e1de511238dbc17e662a121c9462f3",
@@ -58,7 +58,7 @@
     "gymlogin.jpg": "0b963d843fc21688a2f2a66fd1dbf917ff782506bb939a46e23133ce92997ad7",
     "gymweek.jpg": "0b21768c6e5b7cb702a25a16a18ecb2a54c4863f010024f04c79bce3cf6c69e6",
     "home.jpg": "9eaf04770a2ed9b61c652a8c4a8ba1e56ca4b49e1bb7ab7a06355cbd77c0580d",
-    "index.html": "f11a8b72fd9362415853479ca9f992ac274bbddbe46efddade786fd7559f8c3f",
+    "index.html": "f515fe772185761542e88a39f808bc562e913663bd40fc673964a4ec12f240b4",
     "info-001.jpg": "d7bf8a2f84274157a475324ede68ed850382e75a31117a97129283feb11f9881",
     "info-002.jpg": "e151488359a3b1ded613c56aadd6c8dbe013800252282f310e618f87ff4356b2",
     "info-004.jpg": "b1a9f86aa7bbf6a8cd5f06716afe49f8c753ee5be948e7b60e978349d55ae866",
@@ -115,5 +115,5 @@
     "understanding-digital-transformation.pdf": "9f1a03e8d934a9fe146985ba6c1af9ed2103498f8a6c954847604f0b3896272a",
     "wlighting.jpg": "c1097c99f9532be4f9e9cbeb0ad43b3c91954be1482f1384a2a6c6c71ca33b51"
   },
-  "source": "eb5eaf7e433203de2986fb0ea7febd19225a99be"
+  "source": "b3e1fa200f9d0a0f335c7502379ebcacfd4745de"
 }
